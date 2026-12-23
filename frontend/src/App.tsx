@@ -1,7 +1,7 @@
 import { type ReactNode, useEffect, useMemo, useRef, useState } from 'react'
 import {
   Activity, AlertCircle, ArrowRight, BookOpen, Bot, CheckCircle2, ChevronDown, ChevronRight, CircleDot, Clock3,
-  Code2, ExternalLink, FileCode2, GitBranch, GitCommitHorizontal, GitPullRequest, GraduationCap, HelpCircle,
+  Code2, ExternalLink, FileCode2, GitBranch, GitCommitHorizontal, GitPullRequest, Globe, GraduationCap, HelpCircle,
   LayoutDashboard, Link2, Loader2, Lock, LogOut, PanelLeftClose, PanelLeftOpen, Play, Plus, RefreshCw, Rocket, Search,
   Layers, Server, Settings, ShieldCheck, Sparkles, Square, Terminal, TestTube2, UserRound, X,
   Zap, Menu
@@ -1396,10 +1396,20 @@ function LandingPage({
 
                 <div className="creator-actions-row">
                   <a
-                    href="https://github.com/jvjitendra"
+                    href="https://jitendra-kumar-verma-portfolio.vercel.app"
                     target="_blank"
                     rel="noreferrer"
                     className="landing-btn-primary"
+                  >
+                    <Globe size={16} />
+                    <span>Portfolio</span>
+                    <ExternalLink size={14} />
+                  </a>
+                  <a
+                    href="https://github.com/jvjitendra"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="landing-btn-secondary"
                   >
                     <GithubMark size={16} />
                     <span>GitHub Profile</span>
@@ -2391,11 +2401,16 @@ function AccountProfile({
 }
 
 function DeveloperProfile({ onClose }: { onClose: () => void }) {
+  const [showResume, setShowResume] = useState(false)
   return <div className="modal-backdrop" onMouseDown={e => { if (e.target === e.currentTarget) onClose() }}>
     <section className="developer-modal">
-      <header className="developer-head"><div className="developer-identity"><div className="developer-avatar">JK<span /></div><div><h2>{profile.name}</h2><p>{profile.role}</p><small>{profile.location}</small></div></div><button className="close-btn" onClick={onClose}><X size={19} /></button></header>
+      <header className="developer-head"><div className="developer-identity"><div className="developer-avatar">JK<span /></div><div><h2>{profile.name} <button type="button" onClick={() => setShowResume(true)} style={{ fontSize: 11, marginLeft: 8, padding: '3px 9px', borderRadius: 999, border: '1px solid var(--accent)', background: 'transparent', color: 'var(--accent)', cursor: 'pointer', verticalAlign: 'middle' }}>📄 View Resume</button></h2><p>{profile.role}</p><small>{profile.location}</small></div></div><button className="close-btn" onClick={onClose}><X size={19} /></button></header>
       <div className="developer-body">
         <section className="profile-intro profile-full about-section"><h3>About</h3><p>{profile.intro}</p><p>{profile.story}</p></section>
+        <ProfileSection title="Work Experience" className="education-section"><div className="education-card">
+          <div className="education-row"><div><b>Full-Stack Developer — <a href="https://www.marvedge.com/" target="_blank" rel="noreferrer" style={{ color: 'var(--accent)', textDecoration: 'underline' }}>Marvedge</a></b><span>Full-Stack Engineering · Web Applications</span></div><strong>Current</strong></div>
+          <p>Working as a Full-Stack Developer at Marvedge, contributing to the development and continuous improvement of modern web applications and product experiences.</p>
+        </div></ProfileSection>
         <ProfileSection title="Education" className="education-section"><div className="education-card">
           <div className="education-row"><div><b>B.E. Computer Science & Engineering</b><span>Chandigarh University · 2023–2026</span></div><strong>CGPA 7.32</strong></div>
           <div className="education-row"><div><b>Diploma</b><span>SCTVT Odisha</span></div><strong>71.81%</strong></div>
@@ -2408,10 +2423,22 @@ function DeveloperProfile({ onClose }: { onClose: () => void }) {
         <ProfileSection title="Projects" className="projects-section profile-full"><div className="project-list">{projects.map(p => <ProjectCard key={p.name} project={p} />)}</div></ProfileSection>
         <ProfileSection title="Certifications & Achievements" className="certifications-section profile-full"><div className="cert-list">{profile.certifications.map((c, i) => <article className="shine-card cert-card" key={c}><span className="cert-number">{String(i + 1).padStart(2, '0')}</span><div><b>{c.split(' — ')[0]}</b><span>{c.includes(' — ') ? c.slice(c.indexOf(' — ') + 3) : ''}</span></div></article>)}</div></ProfileSection>
         <div className="profile-columns profile-full"><ProfileSection title="Languages" className="languages-section"><div className="compact-list">{profile.languages.map(x => <span key={x}>{x}</span>)}</div></ProfileSection><ProfileSection title="Beyond Code" className="beyond-section"><div className="chip-row">{profile.beyond.map(x => <span key={x}>{x}</span>)}</div></ProfileSection><ProfileSection title="Currently Exploring" className="exploring-section"><div className="chip-row accent">{profile.exploring.map(x => <span key={x}>{x}</span>)}</div></ProfileSection></div>
-        <div className="developer-links profile-full"><a href="https://github.com/jvjitendra" target="_blank" rel="noreferrer"><GitBranch size={14} /> GitHub <ExternalLink size={13} /></a><a href="https://www.linkedin.com/in/jvjitendra/" target="_blank" rel="noreferrer"><Link2 size={14} /> LinkedIn <ExternalLink size={13} /></a><a href="https://www.instagram.com/jv_jitendra/" target="_blank" rel="noreferrer"><Link2 size={14} /> Instagram <ExternalLink size={13} /></a></div>
+        <div className="developer-links profile-full"><a href="/Jitendra_Kumar_Verma_Resume.pdf" onClick={e => { e.preventDefault(); setShowResume(true) }} style={{ background: 'color-mix(in srgb, var(--accent) 15%, transparent)', borderColor: 'color-mix(in srgb, var(--accent) 40%, transparent)', color: '#fff' }}>📄 Resume</a><a href="https://jitendra-kumar-verma-portfolio.vercel.app" target="_blank" rel="noreferrer" style={{ background: 'color-mix(in srgb, var(--accent) 15%, transparent)', borderColor: 'color-mix(in srgb, var(--accent) 40%, transparent)', color: '#fff' }}><Globe size={14} /> Portfolio <ExternalLink size={13} /></a><a href="https://github.com/jvjitendra" target="_blank" rel="noreferrer"><GitBranch size={14} /> GitHub <ExternalLink size={13} /></a><a href="https://www.linkedin.com/in/jvjitendra/" target="_blank" rel="noreferrer"><Link2 size={14} /> LinkedIn <ExternalLink size={13} /></a><a href="https://www.instagram.com/jv_jitendra/" target="_blank" rel="noreferrer"><Link2 size={14} /> Instagram <ExternalLink size={13} /></a></div>
         <footer className="developer-footer profile-full"><span>JITENDRA VERMA · BUILDER & OPERATOR OF DEVPILOT</span><span>DevPilot · Vaani · TaskFlow · + many more</span></footer>
       </div>
     </section>
+    {showResume && (
+      <div style={{ position: 'fixed', inset: 0, zIndex: 120, display: 'flex', flexDirection: 'column', background: 'rgba(6, 5, 14, 0.94)', backdropFilter: 'blur(20px)', color: '#f8fafc' }}>
+        <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '12px 20px', borderBottom: '1px solid rgba(255,255,255,0.1)' }}>
+          <span style={{ fontWeight: 600, fontSize: 14 }}>Jitendra Kumar Verma — Resume.pdf</span>
+          <div style={{ display: 'flex', gap: 10, alignItems: 'center' }}>
+            <a href="/Jitendra_Kumar_Verma_Resume.pdf" download="Jitendra_Kumar_Verma_Resume.pdf" style={{ padding: '6px 12px', borderRadius: 8, background: 'var(--accent)', color: '#0b0a10', fontWeight: 600, fontSize: 12, textDecoration: 'none' }}>⬇ Download PDF</a>
+            <button type="button" onClick={() => setShowResume(false)} style={{ background: 'none', border: 'none', color: '#cbd5e1', fontSize: 22, cursor: 'pointer' }}>×</button>
+          </div>
+        </div>
+        <iframe src="/Jitendra_Kumar_Verma_Resume.pdf" style={{ flex: 1, width: '100%', border: 'none', background: '#1e1b2e' }} title="Resume Preview" />
+      </div>
+    )}
   </div>
 }
 function ProfileSection({ title, children, className = "" }: { title: string; children: ReactNode; className?: string }) { return <section className={`profile-section ${className}`.trim()}><div className="profile-section-title"><span>{title}</span><i /></div>{children}</section> }
