@@ -2425,7 +2425,7 @@ function DeveloperProfile({ onClose }: { onClose: () => void }) {
         <section className="profile-intro profile-full about-section"><h3>About</h3><p>{profile.intro}</p><p>{profile.story}</p></section>
         <ProfileSection title="Work Experience" className="education-section"><div className="education-card">
           <div className="education-row"><div><b>Full-Stack Developer — <a href="https://www.marvedge.com/" target="_blank" rel="noreferrer" style={{ color: 'var(--accent)', textDecoration: 'underline' }}>Marvedge</a></b><span>MERN &amp; Mobile Tech Stack · Web &amp; Mobile Applications</span></div><strong>Current</strong></div>
-          <p>Currently working as a Full-Stack Developer at Marvedge across MERN and Mobile tech stacks, collaborating with the engineering team to build, scale, and ship production web and mobile applications.</p>
+          <p>Currently working as a Full-Stack Developer at Marvedge across MERN and Mobile tech stacks — building and scaling new products, engineering core video processing engines, strengthening application security features, and collaborating with the team on high-impact product improvements.</p>
         </div></ProfileSection>
         <ProfileSection title="Education" className="education-section"><div className="education-card">
           <div className="education-row"><div><b>B.E. Computer Science & Engineering</b><span>Chandigarh University · 2023–2026</span></div><strong>CGPA 7.32</strong></div>
