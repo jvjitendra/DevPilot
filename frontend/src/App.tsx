@@ -1457,6 +1457,30 @@ function LandingPage({
               <div className="creator-side-cards">
                 <article className="creator-card">
                   <div className="side-card-icon theme-cyan">
+                    <Briefcase size={20} />
+                  </div>
+                  <h3 className="side-card-title">Work Experience — <a href="https://www.marvedge.com/" target="_blank" rel="noreferrer" style={{ color: 'var(--accent)', textDecoration: 'underline' }}>Marvedge</a></h3>
+                  <p className="side-card-desc">
+                    Currently working as a Full-Stack Developer at Marvedge across MERN (MongoDB, Express.js, React, Node.js), TypeScript, and Mobile tech stacks, taking end-to-end ownership of building and scaling production web and mobile products. Architected and engineered the core video processing engine with WebAssembly worker lifecycle management, client-side media pipelines, and high-throughput performance optimizations. Designed and implemented daily end-to-end task and payload encryption, strict Content Security Policy (CSP) hardening, and stateless JWT authentication flows across backend services. Collaborate closely with the engineering team on system architecture, automated test suites, API design, and CI/CD release workflows to ship reliable, production-grade software.
+                  </p>
+                  <div className="side-card-stats">
+                    <div className="side-stat">
+                      <span className="stat-label">Role</span>
+                      <strong className="stat-value">Full-Stack Developer</strong>
+                    </div>
+                    <div className="side-stat">
+                      <span className="stat-label">Stack</span>
+                      <strong className="stat-value">MERN &amp; Mobile</strong>
+                    </div>
+                    <div className="side-stat">
+                      <span className="stat-label">Status</span>
+                      <strong className="stat-value">Current</strong>
+                    </div>
+                  </div>
+                </article>
+
+                <article className="creator-card">
+                  <div className="side-card-icon theme-cyan">
                     <ShieldCheck size={20} />
                   </div>
                   <h3 className="side-card-title">Verifiable Engineering Philosophy</h3>
