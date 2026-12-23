@@ -1457,7 +1457,7 @@ function LandingPage({
               <div className="creator-side-cards">
                 <article className="creator-card">
                   <div className="side-card-icon theme-cyan">
-                    <Briefcase size={20} />
+                    <Code2 size={20} />
                   </div>
                   <h3 className="side-card-title">Work Experience — <a href="https://www.marvedge.com/" target="_blank" rel="noreferrer" style={{ color: 'var(--accent)', textDecoration: 'underline' }}>Marvedge</a></h3>
                   <p className="side-card-desc">
