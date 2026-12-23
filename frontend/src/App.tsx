@@ -1396,6 +1396,22 @@ function LandingPage({
 
                 <div className="creator-actions-row">
                   <a
+                    href="/Jitendra_Kumar_Verma_Resume.pdf"
+                    target="_blank"
+                    rel="noreferrer"
+                    className="landing-btn-primary"
+                  >
+                    <span>📄 View Resume</span>
+                    <ExternalLink size={14} />
+                  </a>
+                  <a
+                    href="/Jitendra_Kumar_Verma_Resume.pdf"
+                    download="Jitendra_Kumar_Verma_Resume.pdf"
+                    className="landing-btn-secondary"
+                  >
+                    <span>⬇ Download PDF</span>
+                  </a>
+                  <a
                     href="https://jitendra-kumar-verma-portfolio.vercel.app"
                     target="_blank"
                     rel="noreferrer"
