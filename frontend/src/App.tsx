@@ -2425,7 +2425,12 @@ function DeveloperProfile({ onClose }: { onClose: () => void }) {
         <section className="profile-intro profile-full about-section"><h3>About</h3><p>{profile.intro}</p><p>{profile.story}</p></section>
         <ProfileSection title="Work Experience" className="education-section"><div className="education-card">
           <div className="education-row"><div><b>Full-Stack Developer — <a href="https://www.marvedge.com/" target="_blank" rel="noreferrer" style={{ color: 'var(--accent)', textDecoration: 'underline' }}>Marvedge</a></b><span>MERN &amp; Mobile Tech Stack · Web &amp; Mobile Applications</span></div><strong>Current</strong></div>
-          <p>Currently working as a Full-Stack Developer at Marvedge across MERN and Mobile tech stacks — building and scaling new products, engineering core video processing engines, strengthening application security features, and collaborating with the team on high-impact product improvements.</p>
+          <p>
+            Currently working as a Full-Stack Developer at Marvedge across MERN (MongoDB, Express.js, React, Node.js), TypeScript, and Mobile tech stacks, taking end-to-end ownership of building and scaling production web and mobile products.
+            Architected and engineered the core video processing engine with WebAssembly worker lifecycle management, client-side media pipelines, and high-throughput performance optimizations.
+            Designed and implemented daily end-to-end task and payload encryption, strict Content Security Policy (CSP) hardening, and stateless JWT authentication flows across backend services.
+            Collaborate closely with the engineering team on system architecture, automated test suites, API design, and CI/CD release workflows to ship reliable, production-grade software.
+          </p>
         </div></ProfileSection>
         <ProfileSection title="Education" className="education-section"><div className="education-card">
           <div className="education-row"><div><b>B.E. Computer Science & Engineering</b><span>Chandigarh University · 2023–2026</span></div><strong>CGPA 7.32</strong></div>
